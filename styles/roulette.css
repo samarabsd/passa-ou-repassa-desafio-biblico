@@ -1,0 +1,157 @@
+.roulette-canvas {
+  display: block;
+  width: min(100%, 56dvh, 640px);
+  max-width: 100%;
+  aspect-ratio: 1;
+}
+
+.game-header {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: start;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.round-label,
+.roulette-status span {
+  margin: 0;
+  color: var(--color-cyan);
+  font-size: clamp(0.82rem, 1vw, 1rem);
+  font-weight: 950;
+  letter-spacing: 0.09em;
+  text-transform: uppercase;
+  text-shadow: var(--glow-cyan);
+}
+
+.game-header h1 {
+  margin: 2px 0 0;
+  color: #ffffff;
+  font-size: clamp(2rem, 3.6vw, 3.75rem);
+  line-height: 0.95;
+  text-transform: uppercase;
+  text-shadow:
+    0 0 18px rgba(255, 255, 255, 0.36),
+    0 0 38px rgba(255, 43, 214, 0.42);
+}
+
+.game-toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  gap: 8px;
+}
+
+.roulette-stage {
+  position: relative;
+  display: grid;
+  place-items: center;
+  min-height: 0;
+}
+
+.roulette-frame {
+  position: relative;
+  display: grid;
+  place-items: center;
+  width: min(100%, 59dvh, 680px);
+  aspect-ratio: 1;
+  border-radius: 50%;
+  background:
+    radial-gradient(circle, rgba(255, 255, 255, 0.08), transparent 62%),
+    rgba(0, 0, 0, 0.18);
+  box-shadow:
+    0 0 44px rgba(0, 217, 255, 0.26),
+    0 0 78px rgba(255, 43, 214, 0.22);
+}
+
+.roulette-pointer {
+  position: absolute;
+  top: max(0px, calc(50% - min(29.5dvh, 340px) - 12px));
+  left: 50%;
+  z-index: 4;
+  width: 0;
+  height: 0;
+  transform: translateX(-50%);
+  border-right: 24px solid transparent;
+  border-left: 24px solid transparent;
+  border-top: 54px solid var(--color-yellow);
+  border-bottom: 0;
+  filter:
+    drop-shadow(0 0 14px rgba(255, 224, 102, 0.82))
+    drop-shadow(0 8px 8px rgba(0, 0, 0, 0.42));
+}
+
+.roulette-spin-button {
+  position: absolute;
+  z-index: 5;
+  display: grid;
+  width: min(22vw, 18dvh, 196px);
+  min-width: 146px;
+  aspect-ratio: 1;
+  place-items: center;
+  border: 7px solid #ffe066;
+  border-radius: 50%;
+  color: #0b1026;
+  background:
+    radial-gradient(circle at 38% 28%, #fffbe7, #ffe066 48%, #ff9f1c);
+  box-shadow:
+    var(--glow-yellow),
+    0 0 52px rgba(255, 43, 214, 0.34),
+    inset 0 -10px 22px rgba(0, 0, 0, 0.16);
+  font-size: clamp(0.98rem, 1.35vw, 1.35rem);
+  font-weight: 1000;
+  line-height: 1.05;
+  text-align: center;
+  text-transform: uppercase;
+}
+
+.roulette-spin-button:disabled {
+  cursor: wait;
+  opacity: 0.9;
+  transform: scale(0.98);
+}
+
+.roulette-spin-button:hover:not(:disabled),
+.roulette-spin-button:focus-visible:not(:disabled) {
+  outline: 0;
+  transform: scale(1.03);
+}
+
+.roulette-footer {
+  position: relative;
+  z-index: 2;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(150px, 0.26fr);
+  gap: 10px;
+}
+
+.roulette-status {
+  min-width: 0;
+  padding: 11px 14px;
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  border-radius: var(--radius-md);
+  background: rgba(0, 0, 0, 0.24);
+}
+
+.roulette-status strong {
+  display: block;
+  margin-top: 6px;
+  overflow: hidden;
+  color: #ffffff;
+  font-size: clamp(1.05rem, 1.45vw, 1.55rem);
+  font-weight: 950;
+  text-overflow: ellipsis;
+  text-shadow: var(--glow-pink);
+  white-space: nowrap;
+}
+
+.finish-ready-note {
+  margin: -12px 0 0;
+  color: var(--color-yellow);
+  font-size: clamp(1rem, 1.4vw, 1.2rem);
+  font-weight: 950;
+  text-align: center;
+  text-shadow: var(--glow-yellow);
+}

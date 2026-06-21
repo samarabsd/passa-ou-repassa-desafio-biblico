@@ -1,0 +1,69 @@
+@keyframes pulseGlow {
+  0%,
+  100% {
+    filter: brightness(1);
+  }
+
+  50% {
+    filter: brightness(1.18);
+  }
+}
+
+.primary-action {
+  animation: pulseGlow 2.6s ease-in-out infinite;
+  transition:
+    transform 180ms ease,
+    box-shadow 180ms ease;
+}
+
+@keyframes revealPulse {
+  0%,
+  100% {
+    transform: scale(0.92) rotate(0deg);
+    opacity: 0.62;
+  }
+
+  50% {
+    transform: scale(1.05) rotate(12deg);
+    opacity: 1;
+  }
+}
+
+@keyframes revealTitleIn {
+  from {
+    opacity: 0;
+    transform: scale(0.78) translateY(18px);
+    filter: blur(8px);
+  }
+
+  to {
+    opacity: 1;
+    transform: scale(1) translateY(0);
+    filter: blur(0);
+  }
+}
+
+@keyframes revealDot {
+  0%,
+  100% {
+    transform: translateY(0);
+    opacity: 0.4;
+  }
+
+  50% {
+    transform: translateY(-9px);
+    opacity: 1;
+  }
+}
+
+@keyframes confettiFall {
+  from {
+    opacity: 1;
+    transform: translate3d(0, -20px, 0) rotate(0deg);
+  }
+
+  to {
+    opacity: 0;
+    transform: translate3d(var(--drift), 108vh, 0) rotate(720deg);
+  }
+}

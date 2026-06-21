@@ -1,0 +1,101 @@
+{
+  "sourceRows": 41,
+  "importedQuestions": 41,
+  "countsByTheme": [
+    {
+      "tema": "A Verdadeira Espiritualidade",
+      "quantidade": 1
+    },
+    {
+      "tema": "O Advogado Divino",
+      "quantidade": 4
+    },
+    {
+      "tema": "O Remédio para o Pecado",
+      "quantidade": 4
+    },
+    {
+      "tema": "Identificando o Verdadeiro Cristão",
+      "quantidade": 1
+    },
+    {
+      "tema": "Não Ame o que Deus Odeia",
+      "quantidade": 2
+    },
+    {
+      "tema": "Cuidado com os Anticristos",
+      "quantidade": 1
+    },
+    {
+      "tema": "Os Filhos de Deus",
+      "quantidade": 4
+    },
+    {
+      "tema": "Não Creia em Qualquer Um",
+      "quantidade": 5
+    },
+    {
+      "tema": "Deus é Amor",
+      "quantidade": 5
+    },
+    {
+      "tema": "Todo Cristão é um Vencedor",
+      "quantidade": 1
+    },
+    {
+      "tema": "Agarre-se à Verdade",
+      "quantidade": 5
+    },
+    {
+      "tema": "Retratos de Crentes",
+      "quantidade": 5
+    },
+    {
+      "tema": "Vamos à Batalha",
+      "quantidade": 3
+    }
+  ],
+  "emptyThemes": [],
+  "lowQuestionThemes": [
+    {
+      "tema": "A Verdadeira Espiritualidade",
+      "quantidade": 1
+    },
+    {
+      "tema": "Identificando o Verdadeiro Cristão",
+      "quantidade": 1
+    },
+    {
+      "tema": "Não Ame o que Deus Odeia",
+      "quantidade": 2
+    },
+    {
+      "tema": "Cuidado com os Anticristos",
+      "quantidade": 1
+    },
+    {
+      "tema": "Todo Cristão é um Vencedor",
+      "quantidade": 1
+    }
+  ],
+  "incompleteRows": [],
+  "unknownThemeRows": [],
+  "duplicateIds": [],
+  "generatedIds": [],
+  "missingSequentialIds": [
+    "P029"
+  ],
+  "missingOptionalColumns": [
+    "referencia",
+    "explicacao"
+  ],
+  "formattingIssues": [
+    {
+      "row": 35,
+      "id": "P035",
+      "field": "alternativas",
+      "value": "E",
+      "message": "A planilha possui alternativa E; a interface da V1 deve renderizar alternativas dinamicamente."
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "sourceRows": 20,
+  "importedChallenges": 20,
+  "headerRow": 3,
+  "incompleteRows": [],
+  "duplicateTitles": [
+    {
+      "row": 5,
+      "id": "D002",
+      "titulo": "Versículo embaralhado"
+    },
+    {
+      "row": 7,
+      "id": "D004",
+      "titulo": "Mímica bíblica"
+    },
+    {
+      "row": 9,
+      "id": "D006",
+      "titulo": "Quem sou eu? — 3 imagens"
+    },
+    {
+      "row": 11,
+      "id": "D008",
+      "titulo": "Desenho relâmpago"
+    },
+    {
+      "row": 13,
+      "id": "D010",
+      "titulo": "Louvor misterioso"
+    },
+    {
+      "row": 15,
+      "id": "D012",
+      "titulo": "Telefone sem fio bíblico"
+    },
+    {
+      "row": 20,
+      "id": "D017",
+      "titulo": "Missão secreta"
+    },
+    {
+      "row": 22,
+      "id": "D020",
+      "titulo": "Louvor com emoção trocada"
+    },
+    {
+      "row": 23,
+      "id": "D021",
+      "titulo": "Louvor com emoção trocada"
+    }
+  ],
+  "missingSequentialNumbers": [
+    18
+  ]
+}
